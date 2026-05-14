@@ -1,0 +1,157 @@
+body{
+margin:0;
+font-family:Segoe UI;
+background:linear-gradient(135deg,#e3f2fd,#ffffff);
+}
+
+.dark{
+background:#121212;
+color:white;
+min-height:100vh;
+}
+
+/* navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#111;
+color:white;
+height: 50px;
+}
+
+.logo{
+margin-top:10px;
+}
+
+.navbar a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+
+}
+
+/* slider */
+
+.slider{
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.slider img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+/* products */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:40px;
+}
+
+/* card */
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+}
+
+/* cart */
+
+.cart{
+padding:30px;
+}
+
+.cart-item{
+background:white;
+padding:15px;
+margin-bottom:10px;
+border-radius:8px;
+}
+
+/* checkout */
+
+.checkout{
+padding:30px;
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:300px;
+}
+.filters{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.filters input, .filters select{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.card{
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+button{
+background:#007bff;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+button:hover{
+background:#0056b3;
+transform:scale(1.05);
+}
+
+.checkout{
+max-width:400px;
+margin:40px auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.checkout input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+
